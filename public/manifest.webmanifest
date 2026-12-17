@@ -1,0 +1,18 @@
+{
+  "name": "Mi tutor de inglés",
+  "short_name": "Inglés",
+  "description": "Tutor de inglés personal: conversación, pronunciación, oído, lectura y repaso. IA gratuita dentro del propio dispositivo.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./#hoy",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#d62839",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
