@@ -39,8 +39,8 @@ El tutor de IA (conversación, correcciones, textos y audios nuevos) es un model
 ## Publicarla gratis con GitHub Pages
 
 1. **Sube el código** a un repositorio de GitHub. GitHub Pages gratis necesita que sea **público**. En el repositorio solo está el código; tu progreso nunca se sube.
-2. **Activa Pages:** en el repositorio, ve a **Settings → Pages → Source** y elige **GitHub Actions**.
-3. **Espera al despliegue.** Cada vez que subas cambios a `main`, el flujo `.github/workflows/pages.yml` publica la carpeta `public/`. Tu enlace será `https://TU-USUARIO.github.io/tutor-ingles/`.
+2. **Publicación automática:** cada vez que subas cambios a `main`, el flujo `.github/workflows/pages.yml` copia la carpeta `public/` a la rama `gh-pages`, que es la que publica GitHub Pages (Settings → Pages → Source: rama `gh-pages`, carpeta `/`).
+3. **Tu enlace** será `https://TU-USUARIO.github.io/tutor-ingles/`. Esta app está en https://pablorsmotor-svg.github.io/tutor-ingles/.
 4. **Instálala en el móvil:** abre ese enlace en el móvil.
    - **Android (Chrome):** menú ⋮ → **Instalar app** o **Añadir a pantalla de inicio**.
    - **iPhone (Safari):** botón Compartir → **Añadir a pantalla de inicio**.
